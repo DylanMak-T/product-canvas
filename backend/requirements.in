@@ -1,0 +1,9 @@
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+pydantic>=2.10,<3
+pillow>=11,<14
+httpx>=0.28,<1  # test client only
+sqlalchemy>=2.0,<2.2
+alembic>=1.14,<2
+pytest>=8,<10
+python-multipart>=0.0.20,<1

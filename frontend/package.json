@@ -1,0 +1,28 @@
+{
+  "name": "product-canvas",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 13767",
+    "build": "next build --webpack",
+    "lint": "eslint app",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.577.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.9.0",
+    "tailwindcss": "^4.1",
+    "@tailwindcss/postcss": "^4.1",
+    "eslint": "^9.0",
+    "eslint-config-next": "^16.0.0",
+    "vitest": "^4"
+  }
+}

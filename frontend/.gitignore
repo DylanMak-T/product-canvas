@@ -1,0 +1,8 @@
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+studio-out/
+quality-out/
+fidelity-out/
+dist/
