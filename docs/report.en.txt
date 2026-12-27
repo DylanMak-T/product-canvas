@@ -1,0 +1,81 @@
+Sparkling water range · Main images · Revision 2
+Planned 15 · Delivered 15 · Missing 0
+English translation of the sample report. The app runs local rules only. AI checks are off. Review packaging text, colors, edges, and lighting by eye.
+Thresholds · Short side 800 px · Product coverage 35%–92% · Margin 2.5% · Upscaling 1.25× · Center deviation 8% · Coverage difference 12 percentage points
+
+Individual images
+
+001_Blueberry sparkling water · 1024 × 1024
+Actual size 1024 × 1024 px · Product coverage 59%
+Protected region matches · Pixels compared 16492 · Changed 0 · Clipped 0 · Transparent or translucent pixels skipped 0
+No warnings from local checks
+
+001_Blueberry sparkling water · 1080 × 1440
+Actual size 1080 × 1440 px · Product coverage 60%
+Protected region matches · Pixels compared 18330 · Changed 0 · Clipped 0 · Transparent or translucent pixels skipped 0
+No warnings from local checks
+
+001_Blueberry sparkling water · 1080 × 1350
+Actual size 1080 × 1350 px · Product coverage 60%
+Protected region matches · Pixels compared 18330 · Changed 0 · Clipped 0 · Transparent or translucent pixels skipped 0
+No warnings from local checks
+
+001_Blueberry sparkling water · 1080 × 1920
+Actual size 1080 × 1920 px · Product coverage 60%
+Protected region matches · Pixels compared 18330 · Changed 0 · Clipped 0 · Transparent or translucent pixels skipped 0
+No warnings from local checks
+
+001_Blueberry sparkling water · 1920 × 1080
+Actual size 1920 × 1080 px · Product coverage 60%
+Protected region matches · Pixels compared 18330 · Changed 0 · Clipped 0 · Transparent or translucent pixels skipped 0
+No warnings from local checks
+
+002_Orange sparkling water · 1024 × 1024
+Actual size 1024 × 1024 px · Product coverage 59%
+No protected region set
+No warnings from local checks
+
+002_Orange sparkling water · 1080 × 1440
+Actual size 1080 × 1440 px · Product coverage 60%
+No protected region set
+No warnings from local checks
+
+002_Orange sparkling water · 1080 × 1350
+Actual size 1080 × 1350 px · Product coverage 60%
+No protected region set
+No warnings from local checks
+
+002_Orange sparkling water · 1080 × 1920
+Actual size 1080 × 1920 px · Product coverage 60%
+No protected region set
+No warnings from local checks
+
+002_Orange sparkling water · 1920 × 1080
+Actual size 1920 × 1080 px · Product coverage 60%
+No protected region set
+No warnings from local checks
+
+003_Lime sparkling water · 1024 × 1024
+Actual size 1024 × 1024 px · Product coverage 59%
+No protected region set
+No warnings from local checks
+
+003_Lime sparkling water · 1080 × 1440
+Actual size 1080 × 1440 px · Product coverage 60%
+No protected region set
+No warnings from local checks
+
+003_Lime sparkling water · 1080 × 1350
+Actual size 1080 × 1350 px · Product coverage 60%
+No protected region set
+No warnings from local checks
+
+003_Lime sparkling water · 1080 × 1920
+Actual size 1080 × 1920 px · Product coverage 60%
+No protected region set
+No warnings from local checks
+
+003_Lime sparkling water · 1920 × 1080
+Actual size 1920 × 1080 px · Product coverage 60%
+No protected region set
+No warnings from local checks

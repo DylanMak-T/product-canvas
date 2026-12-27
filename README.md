@@ -4,6 +4,8 @@
 
 # Product Canvas
 
+**简体中文** · [English](README.en.md)
+
 **一套商品图，五种画幅，在 Mac 上完成排版、质检和交付。**
 
 导入商品，选好背景，逐款微调构图。<br>

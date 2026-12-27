@@ -1,0 +1,14 @@
+Product Canvas · First launch on Mac
+
+This guide covers the packaged app on Apple Silicon with macOS 14 or later.
+The local build has an ad hoc signature and has not been notarized by Apple.
+Extract the ZIP and open Product Canvas. Your default browser opens the editor.
+If macOS blocks the app, keep your security settings and use the source instructions in README.en.md.
+
+1. Select a sample can on the left and choose a background. Drag the can or use the position and scale controls on the right.
+2. Press ⌘S to save. Choose Batch export (批量导出). The defaults produce 15 images across three products and five sizes.
+3. Open Tasks (任务), then Review and delivery (质检与交付). Check the results and download the ZIP. Choose Import products (导入商品) to use your own images.
+4. Click the Dock icon to reopen the editor after closing the tab. Save the draft before quitting from the app menu.
+
+The packaged app stores drafts, originals, and past jobs in ~/Library/Application Support/Product Canvas.
+Keep that directory private. Before sharing an export, check the images, draft title, and product filenames.
